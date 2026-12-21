@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Renz Nico Demotica portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1a1d);--ink:light-dark(#12201f,#e8f1f0);--mute:light-dark(#4a5a59,#9fb3b1);--teal:#0e5f69;--deep:light-dark(#0b4a52,#08343a);--dust:#b9552b;--mist:#7fd3dc;--soft:light-dark(#eef5f4,#112629);--line:light-dark(#d6e2e1,#1f3a3e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,4vw,42px);margin-bottom:14px}
+a{color:inherit}
+img{max-width:100%}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.lead{color:var(--mute);max-width:62ch;margin:0 0 28px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding:12px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+nav b{font-family:Sora,sans-serif;font-size:17px}
+nav ul{display:flex;gap:6px 20px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{text-decoration:none;opacity:.85;font-size:15px;padding:6px 0;display:inline-block}
+nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
+</style>
+<nav><div class="wrap"><b>Renz Nico Demotica</b>
+<ul><li><a href="#project">Project</a></li><li><a href="#security">Security</a></li><li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<style>
+.hero{background:var(--teal);color:#fff;padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:end}
+.who{padding-bottom:clamp(40px,6vw,80px)}
+.who img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid #fff;display:block;margin-bottom:22px}
+.who h1{font-size:clamp(36px,5.4vw,56px);margin-bottom:12px}
+.who p{font-size:18px;max-width:46ch;margin:0 0 24px;color:#d9eeef}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;background:#fff;color:var(--teal);font-weight:600;text-decoration:none}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7)}
+.btn:focus-visible{outline:3px solid var(--mist);outline-offset:2px}
+.scene{display:block;width:100%;height:auto}
+.puff{animation:drift 4s ease-in-out infinite}
+.puff:nth-child(2){animation-delay:1.3s}.puff:nth-child(3){animation-delay:2.6s}
+@keyframes drift{0%,100%{transform:translateX(0);opacity:.55}50%{transform:translateX(14px);opacity:.85}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.who{padding-bottom:8px}}
+</style>
+<header class="band hero"><div class="wrap">
+<div class="who">
+<img src="renz.jpg" alt="Renz Nico B. Demotica">
+<h1>Renz Nico B. Demotica</h1>
+<p>BS Information Technology student at North Eastern Mindanao State University. I build IoT devices and the web apps that control them, from ESP32 firmware to Firebase dashboards.</p>
+<div class="btns"><a class="btn" href="#contact">Contact me</a><a class="btn ghost" href="https://github.com/Yami-taro">GitHub</a></div>
+</div>
+<svg class="scene" viewBox="0 0 640 440" role="img" aria-label="Illustration of the dust-responsive sprayer unit beside a haul road, misting water on dust from a passing truck">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b7a85"/><stop offset="1" stop-color="#5fb3b8"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b4f7a"/><stop offset="1" stop-color="#16304f"/></linearGradient>
+<linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9673a"/><stop offset="1" stop-color="#9c4423"/></linearGradient>
+</defs>
+<rect width="640" height="440" fill="url(#sky)"/>
+<circle cx="520" cy="80" r="36" fill="#f6e7a8" opacity=".9"/>
+<path d="M0 250 Q120 190 240 230 T480 210 T640 220 V300 H0Z" fill="#2e7f6a" opacity=".55"/>
+<path d="M0 275 Q160 235 300 262 T640 250 V320 H0Z" fill="#2f6b4f"/>
+<path d="M0 300 H640 V440 H0Z" fill="url(#road)"/>
+<path d="M0 318 Q320 300 640 318" stroke="#e08a5a" stroke-width="3" fill="none" opacity=".6"/>
+<!-- truck -->
+<g transform="translate(36 300)">
+<ellipse cx="95" cy="66" rx="98" ry="8" fill="#6e2e16" opacity=".5"/>
+<rect x="0" y="10" width="130" height="44" rx="4" fill="#e3a72f"/><rect x="0" y="10" width="130" height="10" fill="#c98d1f"/>
+<rect x="132" y="20" width="50" height="34" rx="5" fill="#f0b83a"/><rect x="146" y="26" width="28" height="14" rx="2" fill="#bfe3e8"/>
+<circle cx="30" cy="58" r="12" fill="#222"/><circle cx="30" cy="58" r="5" fill="#777"/>
+<circle cx="100" cy="58" r="12" fill="#222"/><circle cx="100" cy="58" r="5" fill="#777"/>
+<circle cx="160" cy="58" r="12" fill="#222"/><circle cx="160" cy="58" r="5" fill="#777"/>
+</g>
+<!-- dust -->
+<g fill="#d99467"><circle class="puff" cx="34" cy="330" r="30"/><circle class="puff" cx="80" cy="318" r="24"/><circle class="puff" cx="10" cy="345" r="22"/></g>
+<!-- unit -->
+<g transform="translate(430 150)">
+<rect x="56" y="70" width="8" height="160" fill="#5d6b70"/>
+<g transform="rotate(-18 60 60)"><rect x="0" y="40" width="120" height="66" rx="3" fill="url(#panel)"/><path d="M40 40V106M80 40V106M0 73H120" stroke="#6e8db5" stroke-width="2"/><rect x="0" y="40" width="120" height="66" rx="3" fill="none" stroke="#c7d3dc" stroke-width="3"/></g>
+<rect x="22" y="150" width="76" height="64" rx="6" fill="#e9eef0"/><rect x="22" y="150" width="76" height="12" rx="6" fill="#c9d3d7"/>
+<circle cx="40" cy="182" r="5" fill="#3cc46a"/><circle cx="56" cy="182" r="5" fill="#f2c230"/><circle cx="72" cy="182" r="5" fill="#e5483a"/>
+<rect x="34" y="196" width="52" height="8" rx="3" fill="#8a989e"/>
+<rect x="-70" y="214" width="78" height="56" rx="6" fill="#3d8fb8"/><rect x="-70" y="214" width="78" height="10" rx="5" fill="#2f78a0"/>
+<path d="M-30 214 V120 H-6" stroke="#5d6b70" stroke-width="6" fill="none"/>
+<path d="M-6 112 h18 v16 h-18z" fill="#b08a3a"/>
+<g fill="#c8f1f5" opacity=".85"><path d="M-6 120 L-150 70 L-170 140 Z" opacity=".55"/><circle cx="-60" cy="105" r="3"/><circle cx="-90" cy="95" r="2.5"/><circle cx="-110" cy="120" r="3"/><circle cx="-130" cy="100" r="2"/><circle cx="-80" cy="125" r="2"/></g>
+<text x="60" y="240" font-family="Inter,sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">ESP32 + dust sensor</text>
+<text x="-31" y="288" font-family="Inter,sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">Water tank</text>
+<text x="60" y="10" font-family="Inter,sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">Solar panel</text>
+<text x="-118" y="60" font-family="Inter,sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">Mist nozzle</text>
+</g>
+<text x="120" y="420" font-family="Inter,sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">Haul road dust</text>
+</svg>
+</div></header>
+
+<style>
+.about{background:var(--bg)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.facts{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.facts li{border-left:4px solid var(--dust);padding:4px 0 4px 16px}
+.facts b{display:block;font-family:Sora,sans-serif;font-size:22px;color:var(--teal)}
+:root[data-theme=dark] .facts b{color:var(--mist)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .facts b{color:var(--mist)}}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band about"><div class="wrap">
+<div><h2>About me</h2>
+<p class="lead" style="margin-bottom:0">I'm a 4th-year IT student from Carmen, Surigao del Sur, looking for an OJT position. My capstone team built a solar-powered sprayer that controls dust on a mining haul road, and I worked on its firmware, cloud rules and dashboard. I like work where hardware and software meet, and I'm eager to learn from a real development team.</p></div>
+<ul class="facts">
+<li><b>4th year</b>BS Information Technology, NEMSU Cantilan</li>
+<li><b>ESP32 + Firebase</b>Capstone IoT system, firmware to web dashboard</li>
+<li><b>Carpentry NC II</b>TESDA certified, from my TVL senior high track</li>
+</ul>
+</div></section>
+
+<style>
+.proj{background:var(--soft)}
+.proj h3{font-size:clamp(22px,2.6vw,28px);margin-bottom:6px}
+.tag{color:var(--dust);font-weight:600;margin:0 0 16px}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:28px 0;padding:0;list-style:none;counter-reset:s}
+.steps li{background:var(--bg);border-radius:10px;padding:16px;border-top:4px solid var(--teal);font-size:15px}
+.steps strong{display:block;font-family:Sora,sans-serif;margin-bottom:4px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.cols ul{padding-left:20px;margin:8px 0 0}
+.cols li{margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
+.live{margin-top:24px}
+.live .btn{background:var(--teal);color:#fff}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cols,.steps{grid-template-columns:1fr}}
+</style>
+<section class="band proj" id="project"><div class="wrap">
+<h2>Featured project</h2>
+<h3>IoT-Based Dust-Responsive Automatic Watering System</h3>
+<p class="tag">Capstone project, 2026 · for the haul road of Carrascal Nickel Corporation</p>
+<p class="lead">Tanker trucks used to water the road on a fixed schedule, whether it was dusty or not. Our unit measures the dust and sprays only when it's needed, running off-grid on solar power.</p>
+<ol class="steps">
+<li><strong>Measure</strong>An ESP32 reads a GP2Y1010AU0F dust sensor every second.</li>
+<li><strong>Warn</strong>Above 150 µg/m³, the LEDs light in turn and a buzzer beeps.</li>
+<li><strong>Spray</strong>A relay runs a 12V pump and misting nozzle until dust drops.</li>
+<li><strong>Stay safe</strong>The pump stops after 5 minutes and is off at every start-up.</li>
+<li><strong>Report</strong>Readings and spray logs go to Firebase and the dashboard.</li>
+</ol>
+<div class="cols">
+<div><b>What I worked on</b>
+<ul>
+<li>ESP32 firmware in C++: Wi-Fi setup hotspot, device identity and pairing, and Firebase sync.</li>
+<li>Firebase Realtime Database security rules for owners, admins and devices.</li>
+<li>Web dashboard in HTML, CSS and JavaScript with live dust readings, spray history, remote pump control and an admin console, installable on a phone.</li>
+</ul></div>
+<div><b>Built with</b>
+<div class="chips"><span>ESP32</span><span>C++ / Arduino</span><span>Firebase Auth</span><span>Realtime Database</span><span>Firebase Hosting</span><span>JavaScript</span><span>HTML &amp; CSS</span><span>PWA</span><span>Web Push</span><span>Solar power</span></div>
+</div>
+</div>
+<div class="live"><a class="btn" href="https://dust-sprayer-monitoring.web.app">Open the live dashboard</a></div>
+</div></section>
+
+<style>
+.sec .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.bars{display:grid;gap:14px}
+.bar{display:grid;grid-template-columns:5.5em minmax(0,1fr) 2em;align-items:center;gap:12px;font-weight:600}
+.bar i{display:block;height:26px;border-radius:5px}
+.bar span:last-child{font-family:Sora,sans-serif;font-size:20px}
+.sec ul{padding-left:20px;margin:0}
+.sec li{margin-bottom:8px}
+.note{color:var(--mute);font-size:14px;margin-top:12px}
+@media(max-width:760px){.sec .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band sec" id="security"><div class="wrap">
+<div><h2>Security assessment</h2>
+<p class="lead">For Information Assurance and Security 2, our group did a white-box review of the same system. I reviewed the ESP32 firmware and the Firebase rules, ran the automated pattern searches, and wrote up the two high-risk findings.</p>
+<ul>
+<li>Found that anyone could register a device-style account and impersonate a sprayer, and proposed server-issued device tokens.</li>
+<li>Found that the setup hotspot was open and showed a pairing code that never changed, and proposed a password and code rotation.</li>
+<li>Used the OWASP IoT Top 10, OWASP Top 10 and STRIDE, with OWASP risk ratings.</li>
+</ul></div>
+<div><div class="bars" aria-label="Findings by severity">
+<div class="bar"><span>High</span><i style="width:100%;background:#c0392b"></i><span>2</span></div>
+<div class="bar"><span>Medium</span><i style="width:100%;background:#d98a2b"></i><span>2</span></div>
+<div class="bar"><span>Low</span><i style="width:100%;background:var(--teal)"></i><span>2</span></div>
+</div><p class="note">Six findings in all, each with a fix and a remediation plan.</p></div>
+</div></section>
+
+<style>
+.skills{background:var(--deep);color:#fff}
+.skills .lead{color:#cfe6e7}
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.sk div{background:rgba(255,255,255,.07);border-radius:12px;padding:20px}
+.sk h3{font-size:18px;margin-bottom:10px;color:var(--mist)}
+.sk p{margin:0}
+@media(max-width:760px){.sk{grid-template-columns:1fr}}
+</style>
+<section class="band skills" id="skills"><div class="wrap">
+<h2>Skills</h2>
+<div class="sk">
+<div><h3>Languages</h3><p>HTML, CSS, JavaScript, PHP, Python, C++ (Arduino)</p></div>
+<div><h3>Platforms and tools</h3><p>Firebase (Authentication, Realtime Database, Hosting), ESP32, Arduino IDE, Git, GitHub</p></div>
+<div><h3>Other</h3><p>IoT system development, web apps, security code review, technical documentation</p></div>
+</div>
+</div></section>
+
+<style>
+.edu .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--line)}
+.tl li{position:relative;padding:0 0 22px 22px}
+.tl li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--teal);border:3px solid var(--bg)}
+.tl b{display:block}
+.tl span{color:var(--mute)}
+.cert{background:var(--soft);border-radius:12px;padding:24px}
+.cert h3{font-size:20px;margin-bottom:6px}
+@media(max-width:760px){.edu .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band edu" id="education"><div class="wrap">
+<div><h2>Education</h2>
+<ol class="tl">
+<li><b>North Eastern Mindanao State University – Cantilan Campus</b><span>BS Information Technology, 4th year · 2023 – present</span></li>
+<li><b>Madrid National High School</b><span>Senior High School, TVL track (Carpentry) · Junior High School</span></li>
+<li><b>Antao Elementary School</b><span>Elementary</span></li>
+</ol></div>
+<div class="cert"><h3>Certification</h3><p style="margin:0"><b>Carpentry NC II</b><br>Technical Education and Skills Development Authority (TESDA)</p></div>
+</div></section>
+
+<style>
+.contact{background:var(--dust);color:#fff;text-align:center}
+.contact p{margin:0 auto 24px;max-width:52ch;color:#fbe9df}
+.contact .btns{justify-content:center}
+.contact .btn{color:var(--dust)}
+.addr{margin-top:18px;font-size:15px}
+footer{background:var(--deep);color:#cfe6e7;text-align:center;padding:20px 16px;font-size:14px}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+<h2>Let's work together</h2>
+<p>I'm looking for an OJT position in web development, IoT or IT support. Send me an email and I'll get back to you.</p>
+<div class="btns"><a class="btn" href="mailto:demoticarenz@gmail.com">Email me</a><a class="btn ghost" href="https://github.com/Yami-taro">github.com/Yami-taro</a></div>
+<div class="addr">demoticarenz@gmail.com · Carmen, Surigao del Sur, Philippines</div>
+</div></section>
+<footer>© 2026 Renz Nico B. Demotica</footer>
+
+</body>
+</html>
